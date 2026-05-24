@@ -1,4 +1,4 @@
-# MiniOS Kernel
+# MiniOS 
 
 MiniOS is a compact 32-bit x86 kernel project focused on the parts of an operating system that are easiest to hand-wave and hardest to fake: bootstrapping, descriptor tables, interrupts, physical/virtual memory, a kernel heap, keyboard/VGA I/O, block devices, and a small filesystem path that can be exercised from a shell.
 
@@ -107,10 +107,6 @@ minios>
 
 See [`docs/manual-verification.md`](docs/manual-verification.md) for the exact checks used before publishing.
 
-## Why This Project Exists
-
-MiniOS is meant to show systems-level competence in a small, inspectable codebase. The interesting work is not a large feature count; it is the chain of low-level details required to boot, receive interrupts, allocate memory, talk to devices, mount a filesystem, and keep the build reproducible without checked-in binaries.
-
 ## Provenance
 
-This repository is a cleaned public edition of educational x86 OS experiments. Attribution and ownership boundaries are documented in [`NOTICE.md`](NOTICE.md). A broad license is intentionally deferred until provenance has been reviewed in full.
+This repository is a cleaned public edition of educational x86 OS experiments. Attribution and ownership boundaries are documented in [`NOTICE.md`](NOTICE.md). 
